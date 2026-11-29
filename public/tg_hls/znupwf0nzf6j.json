@@ -5,10 +5,10 @@
   "title": "10 Days of a Bad Man 2023 1080p WEB-DL AKWAM",
   "durationSeconds": 1675,
   "rawSegmentCount": 168,
-  "targetDuration": 45,
-  "complete": false,
-  "nextRawIndex": 27,
-  "totalBytes": 54987368,
+  "targetDuration": 56,
+  "complete": true,
+  "nextRawIndex": 168,
+  "totalBytes": 331445504,
   "segments": [
     {
       "index": 0,
@@ -72,6 +72,272 @@
       "bytes": 7765152,
       "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4fBrDGB3oJuYUQxhwZeYSmFcmpKxYgAC5S0AAvf1aFCJLUL5uT5c1z0E",
       "msgId": 57840
+    },
+    {
+      "index": 9,
+      "duration": 37.16,
+      "bytes": 6640160,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4fFrDGQYWMJwgorSQPWiiTYp0AjI2wAC7S0AAvf1aFDf1KvzuKuioD0E",
+      "msgId": 57841
+    },
+    {
+      "index": 10,
+      "duration": 39.76,
+      "bytes": 7632800,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4fJrDGQ3w8nMb9ICirsIeEkJlVQ59QAC7y0AAvf1aFCfUWVusepjNT0E",
+      "msgId": 57842
+    },
+    {
+      "index": 11,
+      "duration": 38.96,
+      "bytes": 7837344,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4fNrDGRWrqkLL_6OmuC5LqkC8fnUYgAC8C0AAvf1aFAhAAE-KMEGtls9BA",
+      "msgId": 57843
+    },
+    {
+      "index": 12,
+      "duration": 32.2,
+      "bytes": 7112040,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4fRrDGRx2SIAAaI295YFgdi-0GCvis0AAvEtAAL39WhQuEw3ilwPOts9BA",
+      "msgId": 57844
+    },
+    {
+      "index": 13,
+      "duration": 36.68,
+      "bytes": 6693928,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4fVrDGSNU4QP5cgyr0ST7oIEsW_ncgAC8y0AAvf1aFA6T-0kDPGofD0E",
+      "msgId": 57845
+    },
+    {
+      "index": 14,
+      "duration": 31.68,
+      "bytes": 7530528,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4fdrDGTfubhtwmEo0TccOmH87Cz0_wAC_C0AAvf1aFBxWnthPICUGz0E",
+      "msgId": 57847
+    },
+    {
+      "index": 15,
+      "duration": 32.8,
+      "bytes": 6832296,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4fhrDGUMQg_KxTuib77OPIlKiyyeRwAC_S0AAvf1aFAbc1GjCsyVPT0E",
+      "msgId": 57848
+    },
+    {
+      "index": 16,
+      "duration": 37.36,
+      "bytes": 6474720,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4flrDGU2-a0_ZpPADPcIoMvZRmq__gAC_y0AAvf1aFBA4wftZWUpJD0E",
+      "msgId": 57849
+    },
+    {
+      "index": 17,
+      "duration": 41.08,
+      "bytes": 8279520,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4fprDGWLdQwQZyzp8V6mcsP9fxQFXwADLgAC9_VoUCrHBZOUUkfhPQQ",
+      "msgId": 57850
+    },
+    {
+      "index": 18,
+      "duration": 55.16,
+      "bytes": 8824344,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4ftrDGW3xZH6-7kQZIIJIYpWyM4i6AACAS4AAvf1aFCiv2HgnyDztD0E",
+      "msgId": 57851
+    },
+    {
+      "index": 19,
+      "duration": 23.96,
+      "bytes": 6751080,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4fxrDGXXTDXyFojHBetTnmnCxz8FSwACAi4AAvf1aFCLoLmg6vqdaT0E",
+      "msgId": 57852
+    },
+    {
+      "index": 20,
+      "duration": 35.28,
+      "bytes": 9199592,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4f1rDGYlCLY-QMje3cQfhiysjCzTZwACCC4AAvf1aFA7NrNaJ9bzxj0E",
+      "msgId": 57853
+    },
+    {
+      "index": 21,
+      "duration": 35.52,
+      "bytes": 6793568,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4f5rDGZIw3_JAAGaUmcs7IdGB5QiYO4AAgsuAAL39WhQrXk_tPkTUJk9BA",
+      "msgId": 57854
+    },
+    {
+      "index": 22,
+      "duration": 30.44,
+      "bytes": 6558568,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4f9rDGZre9myCdfK33-gk-2jxEc53AACDC4AAvf1aFCOzzwpK5vxsT0E",
+      "msgId": 57855
+    },
+    {
+      "index": 23,
+      "duration": 40.6,
+      "bytes": 7178592,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4gABawxmh-BhmCcnde5VnOqAhguqgGAAAg0uAAL39WhQCQG7ip3551k9BA",
+      "msgId": 57856
+    },
+    {
+      "index": 24,
+      "duration": 31.16,
+      "bytes": 6742056,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4gFrDGaiMt0MmgEEF4_JbwY0I5LeDAACDi4AAvf1aFBDkocN_vS9hT0E",
+      "msgId": 57857
+    },
+    {
+      "index": 25,
+      "duration": 39.08,
+      "bytes": 7298912,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4gJrDGbGR2RpZq4S1fOV9nHKKteptQACEC4AAvf1aFAfpzDw9fNMaT0E",
+      "msgId": 57858
+    },
+    {
+      "index": 26,
+      "duration": 37.8,
+      "bytes": 7518496,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4gNrDGbwtFj0xXxPkrDUWWqVSSejxAACES4AAvf1aFAid-0eH_rAAj0E",
+      "msgId": 57859
+    },
+    {
+      "index": 27,
+      "duration": 46.12,
+      "bytes": 10917536,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4gRrDGchUWgDVPFRPTrvHuhIRMbkTAACEy4AAvf1aFA9FmejEsSMYj0E",
+      "msgId": 57860
+    },
+    {
+      "index": 28,
+      "duration": 35.84,
+      "bytes": 7419232,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4gVrDGciYyf8Fql17g1tT_0EnaRCFwACFC4AAvf1aFDuh0CABGjRxz0E",
+      "msgId": 57861
+    },
+    {
+      "index": 29,
+      "duration": 31.8,
+      "bytes": 6338984,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4gZrDGcrBT6AhltZAxpHdGh2sJo_EQACFS4AAvf1aFBOGLjo5xcwLj0E",
+      "msgId": 57862
+    },
+    {
+      "index": 30,
+      "duration": 45.76,
+      "bytes": 6860120,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4gdrDGc5STtS_bKP5zTN6jgkwW1pXAACFi4AAvf1aFCad86IO3-eMD0E",
+      "msgId": 57863
+    },
+    {
+      "index": 31,
+      "duration": 32.52,
+      "bytes": 6432232,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4ghrDGdo4NqIOdepisQtqltZdfLgTQACFy4AAvf1aFBbpBkO1rH-Xj0E",
+      "msgId": 57864
+    },
+    {
+      "index": 32,
+      "duration": 40.76,
+      "bytes": 7401184,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4glrDGflZOwj5gd_LzjpLM9_Sov2yAACGy4AAvf1aFAYwNDc9yvYoT0E",
+      "msgId": 57865
+    },
+    {
+      "index": 33,
+      "duration": 49.92,
+      "bytes": 8481432,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4gprDGgZ2iniC5FH4glYLYWGrZxGrwACHS4AAvf1aFCPE_IFpSdPoT0E",
+      "msgId": 57866
+    },
+    {
+      "index": 34,
+      "duration": 28.92,
+      "bytes": 6615720,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4gtrDGghV3ax4oND5z62o27BCEgd-gACHi4AAvf1aFCFdFotFQ9lKz0E",
+      "msgId": 57867
+    },
+    {
+      "index": 35,
+      "duration": 40.2,
+      "bytes": 8333664,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4gxrDGhZiTL5RWtSBbjVU2C33NtkAwACHy4AAvf1aFDPWd0qT5FNmD0E",
+      "msgId": 57868
+    },
+    {
+      "index": 36,
+      "duration": 34.48,
+      "bytes": 7103016,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4g1rDGhaYHV5m_JfO-Zf-T5JgUmGowACIC4AAvf1aFBVYPnNb2WFsz0E",
+      "msgId": 57869
+    },
+    {
+      "index": 37,
+      "duration": 44.84,
+      "bytes": 7545944,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4g5rDGiMgagLNamjI75lwBLlw-ENXQACIS4AAvf1aFD9bPhqDsc6aD0E",
+      "msgId": 57870
+    },
+    {
+      "index": 38,
+      "duration": 32.32,
+      "bytes": 6348008,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4g9rDGi2v1VHySFJ0PMC-k7_HQUAAScAAiIuAAL39WhQVUS2ttFGoXQ9BA",
+      "msgId": 57871
+    },
+    {
+      "index": 39,
+      "duration": 35.56,
+      "bytes": 6874784,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4hBrDGjTnUcOGaDpH-WzTlafSS5ulwACIy4AAvf1aFBqEPBhlgABb5k9BA",
+      "msgId": 57872
+    },
+    {
+      "index": 40,
+      "duration": 34.64,
+      "bytes": 9217640,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4hFrDGkb3jj5AqoCXWsL7NPpOWtKRwACJi4AAvf1aFCrSrkCxXIwPz0E",
+      "msgId": 57873
+    },
+    {
+      "index": 41,
+      "duration": 45.44,
+      "bytes": 7245144,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4hJrDGlGFuUxcChrD3YF5wTAVMNI6wACKC4AAvf1aFAi2mWoxh0Kzz0E",
+      "msgId": 57874
+    },
+    {
+      "index": 42,
+      "duration": 40.76,
+      "bytes": 7374112,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4hNrDGmL1Q1YuYT4yU_Vtbo7PMHWLwACKi4AAvf1aFCahxT7zUA0hT0E",
+      "msgId": 57875
+    },
+    {
+      "index": 43,
+      "duration": 39.76,
+      "bytes": 7704992,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4hRrDGm86UMEZyLK6DmZRXI59r_ZNAACLC4AAvf1aFBlf2QAASasy9Q9BA",
+      "msgId": 57876
+    },
+    {
+      "index": 44,
+      "duration": 42.48,
+      "bytes": 8724704,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4hVrDGm-yOuXFyKIQ9VTuSZBnyQc5wACLS4AAvf1aFDS6jrI_lTemD0E",
+      "msgId": 57877
+    },
+    {
+      "index": 45,
+      "duration": 37.88,
+      "bytes": 6778528,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4hZrDGnOTcTTObInnDcP4E5DvI-WMAACLi4AAvf1aFDQZj_qHf4nPT0E",
+      "msgId": 57878
+    },
+    {
+      "index": 46,
+      "duration": 3.24,
+      "bytes": 842616,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4hdrDGnS8ONnYXgnZWz0NSOe0BGKmwACLy4AAvf1aFCWVB5U9yfcuz0E",
+      "msgId": 57879
     }
   ]
 }
