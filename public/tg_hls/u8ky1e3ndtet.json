@@ -6,9 +6,9 @@
   "durationSeconds": 9882,
   "rawSegmentCount": 989,
   "targetDuration": 50,
-  "complete": false,
-  "nextRawIndex": 887,
-  "totalBytes": 370573192,
+  "complete": true,
+  "nextRawIndex": 989,
+  "totalBytes": 400411800,
   "segments": [
     {
       "index": 0,
@@ -1262,6 +1262,201 @@
       "bytes": 2092440,
       "fileId": "BQACAgQAAyEGAAMBBaUXhAACyQNrC8iRw7yh1S7C0p67eJu64hGFKgACukIAAvf1YFBCs2p36JFasj0E",
       "msgId": 51459
+    },
+    {
+      "index": 179,
+      "duration": 50,
+      "bytes": 1812696,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAACyQRrC82HvXCoiPTx81V1BUhoWAEAASUAAr9CAAL39WBQ4nLafDxrs0k9BA",
+      "msgId": 51460
+    },
+    {
+      "index": 180,
+      "duration": 50,
+      "bytes": 1641240,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAACyQVrC82IRMb1fq5HYrwEzFcGGHbQFAACwEIAAvf1YFDQ6FpcpV5hTj0E",
+      "msgId": 51461
+    },
+    {
+      "index": 181,
+      "duration": 50,
+      "bytes": 1629208,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAACyQZrC82JWTLfAvf9Evnz0U-QZ4MMPAACwUIAAvf1YFAlb1M8nD7Ahz0E",
+      "msgId": 51462
+    },
+    {
+      "index": 182,
+      "duration": 50,
+      "bytes": 1593112,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAACyQdrC82KiVV89xe5WUlAnuBCqrm_bQACwkIAAvf1YFDEosTp9AmBvj0E",
+      "msgId": 51463
+    },
+    {
+      "index": 183,
+      "duration": 50,
+      "bytes": 1544984,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAACyQhrC82LqXJbglbqcB-sFs8-prDU8QACw0IAAvf1YFCNIMR5aqLS9z0E",
+      "msgId": 51464
+    },
+    {
+      "index": 184,
+      "duration": 50,
+      "bytes": 1566040,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAACyQlrC82P3289jgzP2nRMAu1qO5IWIgACxEIAAvf1YFA-vTQlfA1DJz0E",
+      "msgId": 51465
+    },
+    {
+      "index": 185,
+      "duration": 50,
+      "bytes": 1490840,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAACyQprC82QmPexMq2PAk5KNPj93B8JwQACxUIAAvf1YFBan8p6qR1jhD0E",
+      "msgId": 51466
+    },
+    {
+      "index": 186,
+      "duration": 50,
+      "bytes": 1517912,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAACyQtrC82RqKngLfECxDPGS6LTE66Y-QACxkIAAvf1YFBxZ7thg7Z4pD0E",
+      "msgId": 51467
+    },
+    {
+      "index": 187,
+      "duration": 50,
+      "bytes": 1683352,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAACyQxrC82SGzgcgf8Vrn2AkooeORTKzQACx0IAAvf1YFDesOrZrlA7jT0E",
+      "msgId": 51468
+    },
+    {
+      "index": 188,
+      "duration": 50,
+      "bytes": 1493848,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAACyQ1rC82TOubLLWSQQQKCWz8kf9mZlQACyEIAAvf1YFDs7AABbfYpM909BA",
+      "msgId": 51469
+    },
+    {
+      "index": 189,
+      "duration": 50,
+      "bytes": 1731480,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAACyQ5rC82WO_2CgRSNeXzx3Wpcfiia_gACyUIAAvf1YFBkRYTdaW1PNj0E",
+      "msgId": 51470
+    },
+    {
+      "index": 190,
+      "duration": 50,
+      "bytes": 1358488,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAACyQ9rC82YBn0t4Eikjtkz4qqDOjng4AACykIAAvf1YFAot_i0QvTg8D0E",
+      "msgId": 51471
+    },
+    {
+      "index": 191,
+      "duration": 50,
+      "bytes": 1520920,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAACyRBrC82ZXWArYOPgauCoCkKm67pgpwACy0IAAvf1YFCjwNIfxIljFz0E",
+      "msgId": 51472
+    },
+    {
+      "index": 192,
+      "duration": 50,
+      "bytes": 1547992,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAACyRFrC82ZFLwG-zEzMD8FcWOw3JD2LQACzEIAAvf1YFDECsYx50Ujwz0E",
+      "msgId": 51473
+    },
+    {
+      "index": 193,
+      "duration": 50,
+      "bytes": 1520920,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAACyRJrC82avW3CQVhCcDnHJwmHSWwXOAACzUIAAvf1YFAAAe5zLXESHO49BA",
+      "msgId": 51474
+    },
+    {
+      "index": 194,
+      "duration": 50,
+      "bytes": 1463768,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAACyRNrC82eVAypuOryfeFumQLvrzKLYQACzkIAAvf1YFAmhOEFoFAeeT0E",
+      "msgId": 51475
+    },
+    {
+      "index": 195,
+      "duration": 50,
+      "bytes": 1469784,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAACyRRrC82fpX-7JfF3CoB_1J7zcQrmMAACz0IAAvf1YFAu9RU5Yfia6z0E",
+      "msgId": 51476
+    },
+    {
+      "index": 196,
+      "duration": 50,
+      "bytes": 1439704,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAACyRVrC82ge9AXplUAARi6-NXdD1L2lvkAAtBCAAL39WBQEBhjIAfbsxw9BA",
+      "msgId": 51477
+    },
+    {
+      "index": 197,
+      "duration": 50,
+      "bytes": 1196056,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAACyRZrC82hozcV1rTDBNNE7un4vnDARQAC0UIAAvf1YFDFQbWuyF86vD0E",
+      "msgId": 51478
+    },
+    {
+      "index": 198,
+      "duration": 50,
+      "bytes": 498200,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAACyRdrC82i4Of1ZLJqztHOquqgAg05TAAC0kIAAvf1YFChm843fJSm6D0E",
+      "msgId": 51479
+    },
+    {
+      "index": 199,
+      "duration": 12.042,
+      "bytes": 118064,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAACyRhrC83FrxjF34M0yoa2lKo6W0vBWwAC00IAAvf1YFC5efMnffO7XD0E",
+      "msgId": 51480
     }
-  ]
+  ],
+  "thumbnails": {
+    "version": 1,
+    "interval": 20,
+    "stepSeconds": 20.0041,
+    "durationSeconds": 9882.04,
+    "width": 192,
+    "height": 108,
+    "cols": 10,
+    "rows": 10,
+    "count": 494,
+    "sheets": [
+      {
+        "index": 0,
+        "frames": 100,
+        "bytes": 370782,
+        "fileId": "BQACAgQAAyEGAAMBBaUXhAACyRlrC834Nr2_6jcmXpWGg3PxA-oP_gAC1EIAAvf1YFC2ybqUIaFgnj0E",
+        "msgId": 51481
+      },
+      {
+        "index": 1,
+        "frames": 100,
+        "bytes": 302281,
+        "fileId": "BQACAgQAAyEGAAMBBaUXhAACyRprC834OFNitYd6bzG41W--tSYOKQAC1UIAAvf1YFBxg_QZyGJQHj0E",
+        "msgId": 51482
+      },
+      {
+        "index": 2,
+        "frames": 100,
+        "bytes": 309215,
+        "fileId": "BQACAgQAAyEGAAMBBaUXhAACyRtrC835xIrioxnkNocluZ14_Y3WiQAC1kIAAvf1YFDnPmdCmfXmMz0E",
+        "msgId": 51483
+      },
+      {
+        "index": 3,
+        "frames": 100,
+        "bytes": 259287,
+        "fileId": "BQACAgQAAyEGAAMBBaUXhAACyRxrC835Vm4hpiPumt8DG8fRHX0D6AAC10IAAvf1YFDAlskO3bfZGT0E",
+        "msgId": 51484
+      },
+      {
+        "index": 4,
+        "frames": 94,
+        "bytes": 234579,
+        "fileId": "BQACAgQAAyEGAAMBBaUXhAACyR1rC8368webiC5XHU17_owud5asEQAC2EIAAvf1YFANzwyh2JTo6j0E",
+        "msgId": 51485
+      }
+    ]
+  }
 }
