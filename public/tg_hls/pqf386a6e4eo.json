@@ -6,9 +6,9 @@
   "durationSeconds": 7317,
   "rawSegmentCount": 732,
   "targetDuration": 55,
-  "complete": false,
-  "nextRawIndex": 576,
-  "totalBytes": 356056960,
+  "complete": true,
+  "nextRawIndex": 732,
+  "totalBytes": 457518304,
   "segments": [
     {
       "index": 0,
@@ -856,6 +856,285 @@
       "bytes": 3415960,
       "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4LxrDFLnDCAJO5gt4fN7_TZE2uJz9AACkSwAAvf1aFBEfytlTu69Bz0E",
       "msgId": 57532
+    },
+    {
+      "index": 121,
+      "duration": 49.625,
+      "bytes": 1812696,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4L1rDFaIN9Bs0hzn-w6-NjleChPAfAACnSwAAvf1aFDLxtc3YiVN5z0E",
+      "msgId": 57533
+    },
+    {
+      "index": 122,
+      "duration": 50.292,
+      "bytes": 2191704,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4L5rDFaJ33xBy09Joi8bujoQQbIpaQACniwAAvf1aFDQNq9DBsu1mT0E",
+      "msgId": 57534
+    },
+    {
+      "index": 123,
+      "duration": 51.542,
+      "bytes": 2675992,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4L9rDFaL6iIogAfTH-cN-8aEc7axLwACnywAAvf1aFCyTKUdh8wGED0E",
+      "msgId": 57535
+    },
+    {
+      "index": 124,
+      "duration": 48.459,
+      "bytes": 4002520,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4MBrDFaPjlM6gWJXO0npEKKUXqXZTwACoCwAAvf1aFAemGCQ6mx-GT0E",
+      "msgId": 57536
+    },
+    {
+      "index": 125,
+      "duration": 49.917,
+      "bytes": 7843736,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4MFrDFaSkMGgG8eXa5f4h-elO-Z6KQACoSwAAvf1aFABTztdi0QYIj0E",
+      "msgId": 57537
+    },
+    {
+      "index": 126,
+      "duration": 42.584,
+      "bytes": 2218400,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4MJrDFaUnjnCCkfAr-Ei5Y6CKgxJoAACoiwAAvf1aFAPajkwJVGjBD0E",
+      "msgId": 57538
+    },
+    {
+      "index": 127,
+      "duration": 47.083,
+      "bytes": 2495512,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4MNrDFaVqAABYXWz1cywPZMBEuJK_BoAAqMsAAL39WhQnzhg370z_0g9BA",
+      "msgId": 57539
+    },
+    {
+      "index": 128,
+      "duration": 50,
+      "bytes": 2757208,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4MRrDFaXWIUDXNt8OMbiN7kZswGw6wACpCwAAvf1aFDeRlb7tWMzbD0E",
+      "msgId": 57540
+    },
+    {
+      "index": 129,
+      "duration": 49.333,
+      "bytes": 2853464,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4MVrDFaYDsmyIiTAV_KpVkL4zmb48QACpSwAAvf1aFBhQumB5eNTLz0E",
+      "msgId": 57541
+    },
+    {
+      "index": 130,
+      "duration": 49.916,
+      "bytes": 2324056,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4MZrDFaZK8pMzfI4Lp1UwAyTB7l4_AACpiwAAvf1aFBNCTpm8zUkUj0E",
+      "msgId": 57542
+    },
+    {
+      "index": 131,
+      "duration": 49.166,
+      "bytes": 2005208,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4MdrDFabA_reidQC5UGyioi3QhZioQACpywAAvf1aFDBq1uGwTZgZz0E",
+      "msgId": 57543
+    },
+    {
+      "index": 132,
+      "duration": 43.542,
+      "bytes": 3328352,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4MhrDFacqhcGzUjAy3IQFKaoUzEgUAACqCwAAvf1aFANE981HTneLz0E",
+      "msgId": 57544
+    },
+    {
+      "index": 133,
+      "duration": 50.375,
+      "bytes": 4101784,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4MlrDFae3KQsupVkQ28eEtHAjRe4AgACqSwAAvf1aFAAAcPOCS3BeV09BA",
+      "msgId": 57545
+    },
+    {
+      "index": 134,
+      "duration": 50,
+      "bytes": 2360152,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4MprDFafmHG7ZRYTXot8nR2n9Gr-MgACqiwAAvf1aFDd7e0JwedjWD0E",
+      "msgId": 57546
+    },
+    {
+      "index": 135,
+      "duration": 47.709,
+      "bytes": 2029272,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4MtrDFaivDpudl0B7YSSzTA4UGMTwgACqywAAvf1aFA51TR1j_0efD0E",
+      "msgId": 57547
+    },
+    {
+      "index": 136,
+      "duration": 42.25,
+      "bytes": 2456032,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4MxrDFaj5wH_Cckga4eFq2w7tWw8HQACrCwAAvf1aFC7aizZAutvXD0E",
+      "msgId": 57548
+    },
+    {
+      "index": 137,
+      "duration": 50.75,
+      "bytes": 3187352,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4M1rDFam_OoKfWtTmMwPmtDQQqNJJgACrSwAAvf1aFAdTapgKV_rHT0E",
+      "msgId": 57549
+    },
+    {
+      "index": 138,
+      "duration": 47.5,
+      "bytes": 3301656,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4M5rDFaoNIJp4BHbDuRB9eWd4dKCHgACriwAAvf1aFDrkPpvlNrbbj0E",
+      "msgId": 57550
+    },
+    {
+      "index": 139,
+      "duration": 50.375,
+      "bytes": 3491160,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4M9rDFarT8-Qv0onF-EPEEnZCRsi3gACrywAAvf1aFCKbDsv_wNpvj0E",
+      "msgId": 57551
+    },
+    {
+      "index": 140,
+      "duration": 48.25,
+      "bytes": 2330072,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4NBrDFataIpVKDxbigcZBmHxRnAQsAACsCwAAvf1aFCar_b40OAmij0E",
+      "msgId": 57552
+    },
+    {
+      "index": 141,
+      "duration": 42.833,
+      "bytes": 3737440,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4NFrDFbHdBzks8jtyhqToaLit71SAAOxLAAC9_VoUD0Np20JToOaPQQ",
+      "msgId": 57553
+    },
+    {
+      "index": 142,
+      "duration": 51.125,
+      "bytes": 3536280,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4NJrDFbJgqcmvJS2Z8MLIhqkZfOHlQACsiwAAvf1aFB1F4fTxDC7pz0E",
+      "msgId": 57554
+    },
+    {
+      "index": 143,
+      "duration": 50,
+      "bytes": 4002520,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4NNrDFbNTMqqICWDq1D0skW82XGLWAACsywAAvf1aFDXVCzPRKHdxj0E",
+      "msgId": 57555
+    },
+    {
+      "index": 144,
+      "duration": 49.666,
+      "bytes": 6411928,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4NRrDFbQH0c5Bo8VnyNyqQYWOIgRIAACtCwAAvf1aFDIOrnbN5yhMz0E",
+      "msgId": 57556
+    },
+    {
+      "index": 145,
+      "duration": 39.208,
+      "bytes": 7966688,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4NVrDFbTF4_UBrOszsrMYL9-isWllAACtSwAAvf1aFDjW-EMDNYBqj0E",
+      "msgId": 57557
+    },
+    {
+      "index": 146,
+      "duration": 46.417,
+      "bytes": 6324696,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4NZrDFbXc38VQ_Cvm2xfOm_kHc5VwAACtiwAAvf1aFBph8rXhX_GyT0E",
+      "msgId": 57558
+    },
+    {
+      "index": 147,
+      "duration": 50,
+      "bytes": 1484824,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4NdrDFbYGnUfwm7kPp2UkqVZZgmMOwACtywAAvf1aFD0FFA8iJJNxT0E",
+      "msgId": 57559
+    },
+    {
+      "index": 148,
+      "duration": 50.417,
+      "bytes": 1779608,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4NhrDFbaoInGiIwjWQybE6hRsC9sgAACuCwAAvf1aFD0Z2iKhzrA8j0E",
+      "msgId": 57560
+    },
+    {
+      "index": 149,
+      "duration": 43.168,
+      "bytes": 1692000,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4NlrDFbbRrYQcpn9GWZzlOxN4_6BLwACuSwAAvf1aFAqEOxFrrQ4wD0E",
+      "msgId": 57561
+    },
+    {
+      "index": 150,
+      "duration": 48.21,
+      "bytes": 1469784,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4NprDFbdyu3y1xav1MGA1M_AuceduwACuiwAAvf1aFCj-doE7dsqJj0E",
+      "msgId": 57562
+    },
+    {
+      "index": 151,
+      "duration": 42.168,
+      "bytes": 1225760,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4NtrDFbekykTsfKwKrJ0To3OK2YjdgACuywAAvf1aFB8F8wEoYcnej0E",
+      "msgId": 57563
+    },
+    {
+      "index": 152,
+      "duration": 48.167,
+      "bytes": 1427672,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4NxrDFbf4FhNfpSqIXXv5u_AEPBEWAACvCwAAvf1aFD6jk4pi87bJz0E",
+      "msgId": 57564
+    },
+    {
+      "index": 153,
+      "duration": 24.875,
+      "bytes": 635816,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4N1rDFbgia_zdzat0VBtnqMmXZsXwAACvSwAAvf1aFBCgW5ycS5eqz0E",
+      "msgId": 57565
     }
-  ]
+  ],
+  "thumbnails": {
+    "version": 1,
+    "interval": 15,
+    "stepSeconds": 14.9938,
+    "durationSeconds": 7317,
+    "width": 192,
+    "height": 108,
+    "cols": 10,
+    "rows": 10,
+    "count": 488,
+    "sheets": [
+      {
+        "index": 0,
+        "frames": 100,
+        "bytes": 267930,
+        "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4N5rDFcS152XKKN71K9hL-ikjgViOwACviwAAvf1aFBRzriHxiqOiz0E",
+        "msgId": 57566
+      },
+      {
+        "index": 1,
+        "frames": 100,
+        "bytes": 201933,
+        "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4N9rDFcSBYQ8QerbHLzDunf_GxN7jQACvywAAvf1aFBFhhT3F4vlPT0E",
+        "msgId": 57567
+      },
+      {
+        "index": 2,
+        "frames": 100,
+        "bytes": 238038,
+        "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4OBrDFcTfcJG_rYjLCpWBz4rdbOo0wACwCwAAvf1aFB7Ie_BIgi7oj0E",
+        "msgId": 57568
+      },
+      {
+        "index": 3,
+        "frames": 100,
+        "bytes": 264116,
+        "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4OFrDFcUOK8KuHNbiNGaDnAQ0eDmIgACwSwAAvf1aFB4hg_Y9siB6j0E",
+        "msgId": 57569
+      },
+      {
+        "index": 4,
+        "frames": 88,
+        "bytes": 202705,
+        "fileId": "BQACAgQAAyEGAAMBBaUXhAAC4OJrDFcU6AjS9Ydpf1uXE_V_wqDj4AACwiwAAvf1aFCL06GKnlO3Gj0E",
+        "msgId": 57570
+      }
+    ]
+  }
 }
