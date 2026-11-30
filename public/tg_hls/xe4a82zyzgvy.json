@@ -1,0 +1,42 @@
+{
+  "byseCode": "xe4a82zyzgvy",
+  "channelId": "-1004389672836",
+  "quality": "720p-direct",
+  "title": "Original Sin 2001 720p BluRay AKWAM",
+  "durationSeconds": 89,
+  "rawSegmentCount": 9,
+  "targetDuration": 45,
+  "complete": true,
+  "nextRawIndex": 9,
+  "totalBytes": 15259960,
+  "segments": [
+    {
+      "index": 0,
+      "duration": 19.853,
+      "bytes": 3191864,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAABAQNNaw2S5nuZed-QcPFz1xrWhocAAcfBAAJbNAAC2SVpUN-ZBufH9f2qPQQ",
+      "msgId": 66381
+    },
+    {
+      "index": 1,
+      "duration": 4.922,
+      "bytes": 845624,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAABAQNOaw2S5_zRCpDphtJTiIRNYCOdENIAAlw0AALZJWlQW3CJlvDkxO89BA",
+      "msgId": 66382
+    },
+    {
+      "index": 2,
+      "duration": 28.945,
+      "bytes": 7154152,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAABAQNPaw2S6kYIMJa9vZlVDzr49gQlnFEAAl00AALZJWlQk0uZBlOZ9c09BA",
+      "msgId": 66383
+    },
+    {
+      "index": 3,
+      "duration": 34.868,
+      "bytes": 4068320,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAABAQNQaw2S69yTcM1JVdS1QLE9OrI0ur0AAl40AALZJWlQQw9YLJCTfps9BA",
+      "msgId": 66384
+    }
+  ]
+}
