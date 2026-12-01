@@ -1,0 +1,36 @@
+{
+  "byseCode": "srbvhm9r4sj0",
+  "parentCode": "srbvhm9r4sj0",
+  "channelId": "-1004389672836",
+  "quality": "720p-smart",
+  "title": "Jawan Extended Cut 2023 1080p NF WEB-DL akwam us (720p Smart HD)",
+  "durationSeconds": 10239,
+  "rawSegmentCount": 1024,
+  "targetDuration": 34,
+  "complete": false,
+  "nextRawIndex": 2,
+  "totalBytes": 1890716,
+  "segments": [
+    {
+      "index": 0,
+      "duration": 11.167,
+      "bytes": 938496,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAABARyIaw5PKSimqiXYiuGATgxacLNK57UAAi06AALZJXFQUj7BHi6Alu09BA",
+      "msgId": 72840
+    },
+    {
+      "index": 1,
+      "duration": 12,
+      "bytes": 853144,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAABARyJaw5PKrIILCxe_iB_KCnXdmnsvEEAAi46AALZJXFQNqmlmVPs7C09BA",
+      "msgId": 72841
+    },
+    {
+      "index": 2,
+      "duration": 0.667,
+      "bytes": 99076,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAABARyLaw5PKn84TXfMMSrlPISNUuBP9awAAjA6AALZJXFQMz1qoDMlquY9BA",
+      "msgId": 72843
+    }
+  ]
+}
