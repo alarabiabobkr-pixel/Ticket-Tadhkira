@@ -1,0 +1,91 @@
+{
+  "byseCode": "pn9zkx4hhrt7",
+  "parentCode": "pn9zkx4hhrt7",
+  "channelId": "-1004389672836",
+  "quality": "720p-smart",
+  "title": "The Purge Anarchy 2014 1080p BluRay AKWAM (720p Smart HD)",
+  "durationSeconds": 200,
+  "rawSegmentCount": 20,
+  "targetDuration": 35,
+  "complete": true,
+  "nextRawIndex": 20,
+  "totalBytes": 19885512,
+  "segments": [
+    {
+      "index": 0,
+      "duration": 11.567,
+      "bytes": 1196996,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAABAUc_axCOF0g6aUcfP8GQsaUpSgl6XJ4AAqovAALkBIhQGBB8mtKHNVs9BA",
+      "msgId": 83775
+    },
+    {
+      "index": 1,
+      "duration": 8.4,
+      "bytes": 833216,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAABAUdAaxCOGMyR-vGdiY_iPpo_pLHAO8oAAqsvAALkBIhQQK2wrKQey_s9BA",
+      "msgId": 83776
+    },
+    {
+      "index": 2,
+      "duration": 33.767,
+      "bytes": 3348468,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAABAUdBaxCOHenPARffQzk03_XMeic9OXMAAqwvAALkBIhQMbyu6tnt1wM9BA",
+      "msgId": 83777
+    },
+    {
+      "index": 3,
+      "duration": 31.333,
+      "bytes": 3017776,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAABAUdCaxCOHsJ_QmJT-MRKDq4200fHzswAAq0vAALkBIhQVtMRhMC8yCY9BA",
+      "msgId": 83778
+    },
+    {
+      "index": 4,
+      "duration": 33.8,
+      "bytes": 3350348,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAABAUdDaxCOI-yVsBp7pgmPUVtp2EBAUnsAAq4vAALkBIhQmJTql4WTTTY9BA",
+      "msgId": 83779
+    },
+    {
+      "index": 5,
+      "duration": 31.067,
+      "bytes": 3052368,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAABAUdEaxCOI7mh6cbxPs-rj_rmiwOLtDgAAq8vAALkBIhQEknHJLAHCqM9BA",
+      "msgId": 83780
+    },
+    {
+      "index": 6,
+      "duration": 34.3,
+      "bytes": 3507140,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAABAUdFaxCOJ-ldjrEcsnqsA_41zKW3T3gAArAvAALkBIhQb-jeHxTUq5E9BA",
+      "msgId": 83781
+    },
+    {
+      "index": 7,
+      "duration": 15.633,
+      "bytes": 1579200,
+      "fileId": "BQACAgQAAyEGAAMBBaUXhAABAUdGaxCOKLuQRuL8mQbbuNTIkWWmhEsAArEvAALkBIhQpFwldqzTHFU9BA",
+      "msgId": 83782
+    }
+  ],
+  "thumbnails": {
+    "version": 1,
+    "interval": 5,
+    "stepSeconds": 4.9967,
+    "durationSeconds": 199.87,
+    "width": 192,
+    "height": 108,
+    "cols": 10,
+    "rows": 10,
+    "count": 40,
+    "sheets": [
+      {
+        "index": 0,
+        "frames": 40,
+        "bytes": 113700,
+        "fileId": "BQACAgQAAyEGAAMBBaUXhAABAUdHaxCOLCSq7Af6WaLpfeJgYHOFbWUAArIvAALkBIhQZZbr5Ti_uts9BA",
+        "msgId": 83783
+      }
+    ]
+  }
+}
